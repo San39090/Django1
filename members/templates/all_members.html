@@ -1,0 +1,32 @@
+{% extends "master.html" %}
+
+{% block title %}
+  My tennis club members
+{% endblock %}
+
+{% block content %}
+<ul>
+    {% for i in mynumbers %}
+        <a href="/members/details/{{i.id}}"><li>{{i.firstname}} {{i.lastname}}</li></a>
+    {% endfor %}
+</ul>
+<a href="/">Back to Main</a>
+{% endblock %}
+
+
+<!-- <!DOCTYPE html> code without master template....
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Members</h1>
+    <ul>
+        {% for i in mynumbers %}
+            <a href="/members/details/{{i.id}}"><li>{{i.firstname}} {{i.lastname}}</li></a>
+        {% endfor %}
+    </ul>
+</body>
+</html>-->
